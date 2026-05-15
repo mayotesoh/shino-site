@@ -4,7 +4,7 @@ import { defineConfig } from 'astro/config';
 // リポジトリ名を設定してください（例: /shino-site）
 // ユーザーサイト (username.github.io) の場合は base: '/' のままでOK
 export default defineConfig({
-  site: 'https://your-username.github.io',
+  site: 'https://mayotesoh.github.io',
   base: '/shino-site',
   output: 'static',
 });
